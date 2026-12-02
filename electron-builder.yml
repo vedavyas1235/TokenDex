@@ -1,0 +1,30 @@
+appId: com.tokendex.app
+productName: Token Dex
+copyright: Copyright © 2026 Token Dex
+directories:
+  output: release
+  buildResources: build
+extraMetadata:
+  description: Token Dex
+files:
+  - dist/**/*
+  - package.json
+  - '!node_modules/**/*'
+extraResources:
+  - from: build/icon.png
+    to: icon.png
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.ico
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  deleteAppDataOnUninstall: false
+  runAfterFinish: true
+  shortcutName: Token Dex

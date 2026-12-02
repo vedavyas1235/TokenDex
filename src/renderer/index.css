@@ -1,0 +1,206 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-app: #eceef2;
+    --bg-sidebar: #e5e8ee;
+    --bg-panel: #f2f4f7;
+    --bg-card: #e8ebf0;
+    --bg-elevated: #dde1e8;
+    --border-subtle: rgba(15, 23, 42, 0.085);
+    --border-strong: rgba(15, 23, 42, 0.16);
+    --text-primary: #111827;
+    --text-secondary: #4b5563;
+    --text-muted: #6b7280;
+    --accent: #0070f3;
+    --accent-hover: #005cc5;
+    --accent-soft: rgba(0, 112, 243, 0.1);
+    --accent-text: #0066d6;
+    --code-bg: #14161b;
+    --code-text: #e5e7eb;
+  }
+
+  html.dark {
+    --bg-app: #121316;
+    --bg-sidebar: #16171b;
+    --bg-panel: #191a1f;
+    --bg-card: #202228;
+    --bg-elevated: #282a32;
+    --border-subtle: rgba(255, 255, 255, 0.065);
+    --border-strong: rgba(255, 255, 255, 0.13);
+    --text-primary: #f3f4f6;
+    --text-secondary: #9ca3af;
+    --text-muted: #6b7280;
+    --accent: #2f81f7;
+    --accent-hover: #2563eb;
+    --accent-soft: rgba(47, 129, 247, 0.12);
+    --accent-text: #60a5fa;
+    --code-bg: #0f1014;
+    --code-text: #e4e6eb;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    background-color: var(--bg-app);
+    color: var(--text-primary);
+    font-family: "Segoe UI Variable Text", "Segoe UI", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  }
+
+  html[data-view="bubble"],
+  html[data-view="bubble"] body,
+  html[data-view="bubble"] #root {
+    background: transparent !important;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: "Cascadia Code", "SF Mono", "Consolas", ui-monospace, monospace;
+  }
+}
+
+@keyframes slideFromLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes modalPopIn {
+  from {
+    opacity: 0;
+    transform: scale(0.98) translateY(3px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes detailFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-left {
+  animation: slideFromLeft 190ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-modal-pop {
+  animation: modalPopIn 140ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-detail-in {
+  animation: detailFadeIn 150ms ease-out both;
+}
+
+@keyframes marqueePingPong {
+  0%,
+  18% {
+    transform: translateX(0);
+  }
+  45%,
+  65% {
+    transform: translateX(var(--marquee-shift, 0px));
+  }
+  90%,
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.animate-marquee-pingpong {
+  animation: marqueePingPong var(--marquee-duration, 6s) ease-in-out infinite;
+}
+
+/* Hide horizontal scrollbar while keeping sideways scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Minimal native scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 138, 0.22);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(128, 128, 138, 0.42);
+}
+
+/* Offline highlight.js token theme */
+.hljs {
+  color: var(--code-text);
+  background: transparent;
+}
+
+.hljs-comment,
+.hljs-quote {
+  color: #6b7280;
+  font-style: italic;
+}
+
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-subst {
+  color: #c084fc;
+}
+
+.hljs-string,
+.hljs-doctag,
+.hljs-regexp {
+  color: #34d399;
+}
+
+.hljs-title,
+.hljs-section,
+.hljs-selector-id,
+.hljs-name {
+  color: #60a5fa;
+}
+
+.hljs-number,
+.hljs-literal,
+.hljs-variable,
+.hljs-template-variable,
+.hljs-tag .hljs-attr {
+  color: #fbbf24;
+}
+
+.hljs-type,
+.hljs-class .hljs-title,
+.hljs-built_in {
+  color: #38bdf8;
+}
+
+.hljs-attr,
+.hljs-attribute,
+.hljs-property {
+  color: #f472b6;
+}
