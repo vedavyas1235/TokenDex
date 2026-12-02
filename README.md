@@ -13,17 +13,17 @@
   </p>
 
   <p>
-    <a href="#-download">Download</a> •
-    <a href="#-screenshots">Screenshots</a> •
-    <a href="#-features">Features</a> •
-    <a href="#-security--offline-architecture">Security</a> •
-    <a href="#%EF%B8%8F-development--building-from-source">Build from Source</a>
+    <a href="#download">Download</a> •
+    <a href="#screenshots">Screenshots</a> •
+    <a href="#features">Features</a> •
+    <a href="#security--offline-architecture">Security</a> •
+    <a href="#development--building-from-source">Build from Source</a>
   </p>
 </div>
 
 ---
 
-## ✨ Overview
+## Overview
 
 **Token Dex** is a local-first desktop API key manager built for engineers, researchers, and AI builders juggling credentials across multiple LLM providers, accounts, tiers, and projects.
 
@@ -31,10 +31,10 @@ Instead of scattering keys across `.env` files, plaintext notes, or cloud passwo
 
 ---
 
-## 📥 Download
+## Download
 
 > **Windows 10 / 11 (64-bit) Installer (`v1.0.0`):**  
-> [**⬇️ Download `Token.Dex.Setup.1.0.0.exe`**](https://github.com/vedavyas1235/TokenDex/releases/download/v1.0.0/Token.Dex.Setup.1.0.0.exe)  
+> [**Download `Token.Dex.Setup.1.0.0.exe`**](https://github.com/vedavyas1235/TokenDex/releases/download/v1.0.0/Token.Dex.Setup.1.0.0.exe)  
 > <sub>Direct installer download • <a href="https://github.com/vedavyas1235/TokenDex/releases/tag/v1.0.0">View Release Notes (`v1.0.0`)</a></sub>
 
 ### Quick Install Steps
@@ -46,7 +46,7 @@ Instead of scattering keys across `.env` files, plaintext notes, or cloud passwo
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 ### Dark Mode Vault & SDK Connection Snippets (16:9)
 <p align="center">
@@ -70,7 +70,7 @@ Instead of scattering keys across `.env` files, plaintext notes, or cloud passwo
 
 ---
 
-## 🚀 Features
+## Features
 
 - **100% Offline Guarantee:**
   - Enforced Content Security Policy (`connect-src 'none'`) and Electron `session.defaultSession.webRequest.onBeforeRequest` blocking every external HTTP/WebSocket request outside local `file://`, `data:`, and `blob:` assets.
@@ -96,7 +96,7 @@ Instead of scattering keys across `.env` files, plaintext notes, or cloud passwo
 
 ---
 
-## 🔐 Security & Offline Architecture
+## Security & Offline Architecture
 
 | Layer | Implementation |
 | :--- | :--- |
@@ -108,7 +108,7 @@ Instead of scattering keys across `.env` files, plaintext notes, or cloud passwo
 
 ---
 
-## 🧱 Project Structure
+## Project Structure
 
 ```text
 TokenDex/
@@ -145,7 +145,7 @@ TokenDex/
 
 ---
 
-## 🛠️ Development & Building from Source
+## Development & Building from Source
 
 ### Prerequisites
 - **Node.js** `22+` and **npm**
@@ -177,6 +177,6 @@ npm run package:win
 
 ---
 
-## 📄 License
+## License
 
 MIT © Token Dex (see [`package.json`](package.json))
