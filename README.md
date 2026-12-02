@@ -16,7 +16,6 @@
     <a href="#-download">Download</a> •
     <a href="#-screenshots">Screenshots</a> •
     <a href="#-features">Features</a> •
-    <a href="#-supported-providers">Providers</a> •
     <a href="#-security--offline-architecture">Security</a> •
     <a href="#%EF%B8%8F-development--building-from-source">Build from Source</a>
   </p>
@@ -95,27 +94,6 @@ Instead of scattering keys across `.env` files, plaintext notes, or cloud passwo
   - Export password-protected `.tdexbackup` files and inspect backup summaries (`Preview`) before importing in **Merge** or **Replace** mode.
 - **Dark & Light Themes:**
   - Instant header toggle next to **Token Dex** and persisted across sessions (including the Quick-Copy popup).
-
----
-
-## 🤖 Supported Providers
-
-Token Dex includes **11 built-in provider presets** (with custom SVG badges, default base URLs, model catalogs, and official SDK connection templates) plus full **Custom Provider** support:
-
-| Provider | Default Endpoint | Default Language |
-| :--- | :--- | :--- |
-| **OpenAI** | `https://api.openai.com/v1` | Python |
-| **Google Gemini** | `https://generativelanguage.googleapis.com/v1beta` | Python |
-| **Anthropic** | `https://api.anthropic.com/v1` | Python |
-| **OpenRouter** *(469 offline models)* | `https://openrouter.ai/api/v1` | Python |
-| **Groq** | `https://api.groq.com/openai/v1` | Python |
-| **DeepSeek** | `https://api.deepseek.com` | Python |
-| **Mistral AI** | `https://api.mistral.ai/v1` | Python |
-| **Together AI** | `https://api.together.xyz/v1` | Python |
-| **Hugging Face** | `https://router.huggingface.co/v1` | Python |
-| **xAI (Grok)** | `https://api.x.ai/v1` | Python |
-| **Ollama (Local)** | `http://localhost:11434` | Python |
-| **Custom Provider** | Configurable | Configurable |
 
 ---
 
