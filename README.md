@@ -4,7 +4,7 @@
   <p><strong>A 100% offline Windows desktop vault for organizing, masking, and copying your AI &amp; developer API keys.</strong></p>
 
   <p>
-    <a href="https://github.com/vedavyas1235/TokenDex/releases/latest">
+    <a href="https://github.com/vedavyas1235/TokenDex/releases/download/v1.0.0/Token.Dex.Setup.1.0.0.exe">
       <img src="https://img.shields.io/badge/Download-Windows%20Installer%20(.exe)-2f81f7?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Installer" />
     </a>
     <img src="https://img.shields.io/badge/Offline-100%25%20Zero%20Network-10b981?style=for-the-badge" alt="100% Offline" />
@@ -33,13 +33,12 @@ Instead of scattering keys across `.env` files, plaintext notes, or cloud passwo
 
 ## 📥 Download
 
-> **Windows 10 / 11 (64-bit) Installer:**  
-> [**⬇️ Download `Token Dex Setup 1.0.0.exe`**](https://github.com/vedavyas1235/TokenDex/releases/latest)
->
-> *(Maintainer note: After pushing, upload `release/Token Dex Setup 1.0.0.exe` to a GitHub Release — or attach it in a GitHub Issue/PR and replace the `https://github.com/vedavyas1235/TokenDex/releases/latest` link above with the direct attachment URL.)*
+> **Windows 10 / 11 (64-bit) Installer (`v1.0.0`):**  
+> [**⬇️ Download `Token.Dex.Setup.1.0.0.exe`**](https://github.com/vedavyas1235/TokenDex/releases/download/v1.0.0/Token.Dex.Setup.1.0.0.exe)  
+> <sub>Direct installer download • <a href="https://github.com/vedavyas1235/TokenDex/releases/tag/v1.0.0">View Release Notes (`v1.0.0`)</a></sub>
 
 ### Quick Install Steps
-1. Download **`Token Dex Setup 1.0.0.exe`** from the link above.
+1. Click the download link above to start downloading **`Token.Dex.Setup.1.0.0.exe`**.
 2. Run the NSIS installer (supports custom install location, Desktop shortcut, and Start Menu shortcut; does not delete your vault data on uninstall).
 3. Launch **Token Dex** — no account sign-in or internet connection is required.
 
